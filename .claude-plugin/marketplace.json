@@ -1,0 +1,14 @@
+{
+  "name": "mba-ai-exam-blueprint",
+  "owner": {
+    "name": "yaswanthkumarp21"
+  },
+  "description": "Claude skill that builds MBA practice exam papers and an answer key from course material",
+  "plugins": [
+    {
+      "name": "mba-ai-exam-blueprint",
+      "source": "./",
+      "description": "Claude skill that builds MBA practice exam papers and an answer key from course material"
+    }
+  ]
+}

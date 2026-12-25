@@ -1,0 +1,10 @@
+{
+  "name": "mba-ai-exam-blueprint",
+  "version": "1.0.0",
+  "description": "Claude skill that builds MBA practice exam papers and an answer key from course material",
+  "author": {
+    "name": "yaswanthkumarp21"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/yaswanthkumarp21/mba-ai-exam-blueprint"
+}
